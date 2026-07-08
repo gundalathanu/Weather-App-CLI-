@@ -1,2 +1,12 @@
-# Weather-App-CLI-
-A Python command-line weather application that displays current weather information such as temperature, humidity, and weather conditions using a weather API.
+# Weather App (CLI)
+
+## Description
+A simple command-line weather application using Python and the free wttr.in weather service.
+
+## Requirements
+pip install -r requirements.txt
+
+## Run
+python main.py
+
+Enter any city name to view the current weather.
